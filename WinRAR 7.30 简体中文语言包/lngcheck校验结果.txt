@@ -1,0 +1,17 @@
+﻿
+LNGCHECK. Check integrity of WinRAR lng files.
+Using lng files for WinRAR 7.30 built on 2026-12-11
+
+Checking rar.lng        (UTF-16)   OK
+
+Checking rarext.lng     (UTF-16)   OK
+
+Checking setup.lng      (UTF-16)   OK
+
+Checking sfx.lng        (UTF-16)   OK
+
+Checking uninstall.lng  (UTF-16)   OK
+
+Checking winrar.lng     (UTF-16)   OK
+
+All OK

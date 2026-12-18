@@ -1,0 +1,12 @@
+# 本地使用的 WinRAR 官方安装包：受原 EULA 约束，不纳入仓库
+/winrar-x64-730.exe
+
+# 本机运行生成，含个人环境信息，不纳入仓库
+/WinRAR 7.30 简体中文语言包/安装结果.txt
+/WinRAR 7.30 简体中文语言包/卸载结果.txt
+/WinRAR 7.30 简体中文语言包/汉化效果-主界面.png
+
+# 常见本地临时文件
+*.log
+Thumbs.db
+desktop.ini
